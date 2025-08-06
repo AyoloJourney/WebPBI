@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas PBI ke 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/feather-icons"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Chewy&family=Michroma&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- navbar -->
+    <header>
+        <nav>
+            <div onclick="location.href='#hero'" id="kedaijus">K E D A I <span>J U S</span></div>
+            <a href="#produk"><i data-feather="shopping-cart"></i> Produk</a>
+            <a href="#testimoni"><i data-feather="user"></i> Testimoni</a>
+            <a href="#formulir"><i data-feather="file-text"></i> Formulir</a>
+            <div id="menu-icon"><i data-feather="menu"></i></div>
+        </nav>    
+    </header>
+
+    <div id="menu-bar">
+        <div class="container">
+            <div>
+                <a href="#produk"><i data-feather="shopping-cart"></i> Produk</a>
+            </div>
+            <div>
+                <a href="#testimoni"><i data-feather="user"></i> Testimoni</a>
+            </div>
+            <div>
+                <a href="#formulir"><i data-feather="file-text"></i> Formulir</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- hero -->
+    <section id="hero">
+        <div class="container scroll-fade">
+            <h1>Selamat Datang di <span>"Kedai Jus"</span></h1>
+            <p>Lokasi ada di Lorem ipsum, Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sit, molestias? Lorem ipsum, dolor sit amet consectetur adipisicing elit. Alias, ducimus.</p>
+            <button>Order Here!</button>
+        </div>
+    </section>
+
+    <!-- produk -->
+    <section id="produk">
+        <div class="container scroll-fade">
+            <h2>List Produk Kami</h2>
+            <h3>Best Seller!</h3>
+            <div class="grup-item scroll-fade">
+                <div class="grup">
+                    <img class="item" src="semangka.png" alt="">
+                    <div>Jus Semangka</div>
+                </div>
+                <div class="grup">
+                    <img class="item" src="alpukat.png" alt="">
+                    <div>Jus Alpukat</div>
+                </div>
+                <div class="grup">
+                    <img class="item" src="stroberi.png" alt="">
+                    <div>Jus Stroberi</div>
+                </div>
+                <div class="grup">
+                    <img class="item" src="melon.png" alt="">
+                    <div>Jus Melon</div>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 3rem;">Most Recommended!</h3>
+            <div class="grup-item scroll-fade">
+                <div class="grup">
+                    <img class="item" src="semangka.png" alt="">
+                    <div>Jus Semangka</div>
+                </div>
+                <div class="grup">
+                    <img class="item" src="alpukat.png" alt="">
+                    <div>Jus Alpukat</div>
+                </div>
+                <div class="grup">
+                    <img class="item" src="stroberi.png" alt="">
+                    <div>Jus Stroberi</div>
+                </div>
+                <div class="grup">
+                    <img class="item" src="melon.png" alt="">
+                    <div>Jus Melon</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- testimoni -->
+    <section id="testimoni">
+        <div class="container scroll-fade">
+            <h1 style="padding: 10px;">Testimoni</h1>
+            <div class="grup">
+                <div class="grup-item scroll-fade">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda reiciendis voluptas autem veniam saepe optio, velit maiores, sunt rerum, ratione facilis voluptate commodi ut doloremque quidem atque? Earum, est quo.</p>
+                    <div>~Author</div>
+                </div>
+                <div class="grup-item scroll-fade">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda reiciendis voluptas autem veniam saepe optio, velit maiores, sunt rerum, ratione facilis voluptate commodi ut doloremque quidem atque? Earum, est quo.</p>
+                    <div>~Author</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- formulir -->
+    <section id="formulir" style="padding: 50px 0px;">
+        <div class="container scroll-fade">
+            <form>
+                <h1>Formulir</h1>
+                <div class="grup">
+                    <label for="email">Email: </label>
+                    <input type="text" name="email" id="email" placeholder="Masukan Email">
+                </div>
+                <div class="grup">
+                    <label for="message">Pesan: </label>
+                    <textarea name="message" id="message" rows="4" cols="35" placeholder="Pesan Untuk Kami.."></textarea>
+                </div>
+                <div id="divbutton">
+                    <button id="submit">Submit</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+     <!-- footer -->
+    <footer>
+        <div class="container scroll-fade">
+            <h2>Our Contact</h2>
+            <div><i data-feather="mail"></i> Email: kedaijus@gmail.com</div>
+            <div><i data-feather="phone"></i> Telp: +62</div>
+            <div><i data-feather="map-pin"></i> Location: Jl. jalanjalan</div>
+        </div>
+    </footer>
+
+    <script>
+      feather.replace();
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,488 @@
+:root {
+    --primary-color: orange;
+    --secondary-color: rgb(236, 214, 116);
+    --font-banger: "Bangers", system-ui;
+    --font-chewy: "Chewy", system-ui;
+
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* navbar */
+header nav {
+    z-index: 2;
+    display: flex;
+    position: fixed;
+    justify-content: space-around;
+    height: 60px;
+    top: 0;
+    background-color: var(--primary-color);
+    left: 0; right: 0; align-items: center; 
+    color: white; 
+    text-decoration: none;
+}
+header nav #kedaijus {
+    font-family: var(--font-banger);
+    font-weight: 400;
+    font-style: normal;
+    font-size: 2rem;
+    transition: 1s;
+    margin-left: 5%;
+    margin-right: 40%;
+}
+header nav div span {
+    color: var(--secondary-color);
+    transition: 1s;
+}
+header nav div:hover, header nav div:hover span {
+    cursor: pointer;
+    color: var(--secondary-color);
+    opacity: 0.8;
+}
+header nav a {
+    font-family: var(--font-banger);
+    font-weight: 400;
+    font-style: normal;
+    color: white;
+    text-decoration: none;
+    font-size: 1.5rem;
+    transition: 0.3s;
+}
+header nav a:hover {
+    opacity: 0.8;
+}
+header nav #menu-icon {
+    display: none;
+    scale: 1.3;
+}
+
+
+/* menu-bar */
+#menu-bar{
+    display: none;
+}
+
+
+/* hero */
+#hero {
+    display: flex; 
+    align-items: center;
+    background-image: url(hero.jpg);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: right;
+    background-color: var(--secondary-color);
+    font-family: var(--font-chewy);
+    font-weight: 400;
+    font-style: normal;
+    height: 100vh;
+}
+#hero div {
+    font-size: 2rem; 
+    width: 600px;
+    margin: 0 3rem;
+    color: var(--primary-color);
+}
+#hero div h1 {
+    -webkit-text-stroke: 0.2px black;
+}
+#hero div h1 span {
+    color: white;
+}
+#hero div p {
+    font-size: 1.3rem;
+}
+#hero div button {
+    padding: 1rem 2rem;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 8px;
+    margin: 1rem 0rem;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: 600;
+    box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 0.3)
+}
+
+
+/* produk */
+#produk {
+    background-color: rgba(236, 214, 116, 0.8);
+    height: 120vh;
+}
+#produk .container {
+    padding-top: 60px;
+    margin: 0 3rem;
+}
+#produk .container h2 {
+    margin: 1rem;
+    font-family: var(--font-chewy);
+    color: var(--primary-color);
+    -webkit-text-stroke: 0.2px black;
+    font-size: 3rem;
+}
+#produk .container h3 {
+    font-family: var(--font-chewy);
+    color: var(--primary-color);
+    font-size: 2rem;
+    -webkit-text-stroke: 0.2px black;
+
+}
+#produk .container .grup-item {
+    gap: 20px;
+    display: flex;
+    font-size: 1.3rem;
+    font-family: var(--font-chewy);
+    color: var(--primary-color);
+    -webkit-text-stroke: 0.2px black;
+}
+#produk .container .grup-item .grup {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+#produk .container .grup-item .item {
+    width: 150px;
+    height: 150px;
+    border-radius: 10px;
+    border: 3px solid black;
+    background-color: orange;
+    overflow: hidden;
+}
+#produk .container .grup-item .item img {
+    width: 100px;
+}
+
+
+/* testimoni */
+#testimoni {
+    height: 100vh;
+    background-color: rgba(236, 214, 116, 0.6);
+    display: flex;
+}
+#testimoni .container {
+    padding-top: 60px;
+    margin: 0 3rem;
+}
+#testimoni .container h1 {
+    margin: 1rem;
+    font-family: var(--font-chewy);
+    color: var(--primary-color);
+    -webkit-text-stroke: 0.2px black;
+    font-size: 3rem;
+}
+#testimoni .grup {
+    display: flex;
+    gap: 30px;
+}
+#testimoni .grup-item {
+    width: 200px;
+    padding: 30px;
+    border-radius: 10px;
+    background-color: rgb(255, 195, 85);
+}
+#testimoni .grup-item div {
+    text-align: end;
+    padding-top: 10px;
+}
+#testimoni .grup-item p {
+    background-color: rgb(255, 221, 158);
+    border-radius: 10px;
+    padding: 10px;
+}
+
+
+/* formulir */
+#formulir {
+    height: 60vh;
+    background-color: rgba(236, 214, 116, 0.7);
+}
+#formulir .container {
+    padding-top: 60px;
+    margin: 0 3rem;
+    font-family: var(--font-chewy);
+    width: 70%;
+}
+#formulir .container h1 {
+    margin: 1rem;
+    color: var(--primary-color);
+    -webkit-text-stroke: 0.2px black;
+    font-size: 3rem;
+}
+#formulir .container form {
+    background-color: var(--secondary-color);
+    padding: 2rem;
+    border-radius: 1rem;
+}
+#formulir .container .grup {
+    margin: 10px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    max-width: 300px;
+}
+#formulir .container .grup input {
+    padding: 0.3rem 1rem;
+    border-radius: 0.3rem;
+    width: 100%;
+
+}
+#formulir .container #divbutton {
+    max-width: 400px;
+    display: flex; 
+    justify-content: center;
+}
+#formulir .container button {
+    padding: 0.5rem 1rem;
+    color: white;
+    background-color: var(--primary-color);
+    font-size: 1.1rem;
+    border-radius: 0.5rem;
+    box-shadow: 4px 4px 0px 0px rgba(0, 0, 0, 0.3);
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+/* footer */
+footer {
+    background-color: var(--secondary-color);
+    height: 30vh;
+    font-family: var(--font-chewy);
+}
+footer .container {
+    margin: 0 3rem;
+    padding: 2rem 0;
+}
+footer .container h2 {
+    color: var(--primary-color);
+    font-size: 2rem;
+}
+
+
+
+
+.scroll-fade {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease-out;
+}
+
+.scroll-fade.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+
+
+/* tampilan tablet */
+@media (max-width: 400px) {
+
+    /* nav */
+    header nav a{
+        display: none;
+    }
+    header nav #menu-icon {
+        display: block;
+        margin-right: 1rem;
+    }
+
+    /* menu-bar */
+    #menu-bar{
+        display: block;
+        position: fixed;
+        width: 40%;
+        height: 35%;
+        background-color: white;
+        right: 0;
+        transform: translateX(100%);
+        transition: 0.5s;
+        background-color: #ffb836;
+        z-index: 1;
+        border-radius: 40px;
+    }
+    #menu-bar.active{
+        transform: translateX(0%);
+    }
+    #menu-bar .container {
+        padding-top: 60px;
+        font-family: var(--font-banger);
+        font-weight: 400;
+        font-style: normal;
+        font-size: 1.4rem;  
+    }
+    #menu-bar .container div {
+        margin: 1rem 1rem 2rem 1rem;
+        border-bottom: 1px solid black ;
+    }
+    #menu-bar .container a {
+        color: rgb(255, 255, 255);
+        text-decoration: none;
+    }
+
+
+    /* hero */
+    #hero {
+        background-color:#e1c33d;
+        display: flex;
+        align-items: start;
+    }
+    #hero .container {
+        font-size: 1.5rem;
+        margin-top: 10rem;
+        text-align: center;
+    }
+    #hero div h1 span {
+        font-size: 3.5rem;
+    }
+    #hero div p {
+        font-size: 1.1rem;
+        color: white;
+    }
+    #hero div button {
+        margin-top: 3rem;
+        padding: 0.8rem 1.6rem;
+    }
+
+    /* produk */
+    #produk {
+        height: 150vh;
+    }
+    #produk .container {
+        margin: 0 1rem;
+    }
+    #produk .container h2 {
+        margin-left: 0;
+        font-size: 2rem;
+    }
+    #produk .container h3 {
+        font-family: var(--font-chewy);
+        color: var(--primary-color);
+        font-size: 1.5rem;
+        -webkit-text-stroke: 0.2px black;
+        margin-bottom: 0.5rem;
+    }
+    #produk .container .grup-item {
+        gap: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        font-size: 1.3rem;
+        font-family: var(--font-chewy);
+        color: var(--primary-color);
+        -webkit-text-stroke: 0.2px black;
+    }
+    #produk .container .grup-item .grup {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        text-align: center;
+    }
+    #produk .container .grup-item .item {
+        width: 150px;
+        height: 150px;
+        border-radius: 10px;
+        border: 3px solid black;
+        background-color: orange;
+        overflow: hidden;
+    }
+    #produk .container .grup-item .item img {
+        width: 100px;
+    }
+
+
+    /* testimoni */
+    #testimoni {
+        height: 100vh;
+        background-color: rgba(236, 214, 116, 0.6);
+        display: flex;
+    }
+    #testimoni .container {
+        margin: 0 1rem;
+        text-align: center;
+    }
+    #testimoni .container h1 {
+        margin: 0px;
+        font-family: var(--font-chewy);
+        color: var(--primary-color);
+        -webkit-text-stroke: 0.2px black;
+        font-size: 2rem;
+    }
+    #testimoni .grup {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        justify-content: center;
+    }
+    #testimoni .grup-item {
+        width: 200px;
+        padding: 30px;
+        border-radius: 10px;
+        background-color: rgb(255, 195, 85);
+    }
+    #testimoni .grup-item div {
+        text-align: end;
+        padding-top: 10px;
+    }
+    #testimoni .grup-item p {
+        background-color: rgb(255, 221, 158);
+        border-radius: 10px;
+        padding: 10px;
+    }
+
+    /* formulir */
+    #formulir {
+        height: 60vh;
+    }
+    #formulir .container {
+        padding-top: 0px;
+        margin: 0;
+        font-family: var(--font-chewy);
+        width: 100%;
+    }
+    #formulir .container h1 {
+        margin: 1rem;
+        color: var(--primary-color);
+        -webkit-text-stroke: 0.2px black;
+        font-size: 2rem;
+    }
+    #formulir .container form {
+        background-color: var(--secondary-color);
+        padding: 1rem;
+        border-radius: 1rem;
+        margin: 1rem;
+    }
+    #formulir .container .grup {
+        margin: 10px;
+        font-size: 1rem;
+        display: flex;
+        align-items: start;
+        gap: 10px;
+        max-width: 300px;
+    }
+    #formulir .container .grup input {
+        padding: 0.3rem 1rem;
+        border-radius: 0.3rem;
+        width: 100%;
+    }
+    #formulir .container #divbutton {
+        max-width: 400px;
+        display: flex; 
+        justify-content: center;
+    }
+    #formulir .container button {
+        font-size: 1rem;
+        padding: 0.2rem 0.5rem;
+        cursor: pointer;
+    }
+}
